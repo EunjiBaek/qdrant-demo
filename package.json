@@ -1,0 +1,19 @@
+{
+  "name": "garments-embedding",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@pinecone-database/pinecone": "^6.1.3",
+    "@qdrant/js-client-rest": "^1.16.1",
+    "dotenv": "^17.2.3",
+    "mssql": "^12.1.1",
+    "openai": "^6.9.1"
+  }
+}
